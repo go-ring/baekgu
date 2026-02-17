@@ -39,26 +39,6 @@
   </tr>
   <tr>
     <td align="center">
-      • 인프라 및 CI/CD 파이프라인 구축<br>
-      • GLP 모니터링 시스템 구축<br>
-      • 토스페이먼츠 API 가상결제<br>
-      • Github OAuth & JWT 설계
-    </td>
-    <td align="center">
-      • WebSocket/STOMP 실시간 채팅 구현<br>
-      • QueryDSL을 활용한 채팅 커서 페이징 최적화<br>
-      • 백엔드 비즈니스 로직 개발<br>
-      • WebClient 활용 AI 서비스 연동
-    </td>
-    <td align="center">
-      • 실시간 채팅 구현<br>
-      • Toss Payments 연동<br>
-      • Zustand 전역 상태 관리<br>
-      • 메시지 페칭 최적화
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <img src="README_IMG/문경진.jpg" width="200"><br>
       <b>문경진</b><br>
       <sub>AI Engineer</sub>
@@ -72,26 +52,6 @@
       <img src="README_IMG/류지우.jpg" width="200"><br>
       <b>류지우</b><br>
       <sub>Frontend & Design</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      • LLM 파이프라인 구축<br>
-      • OCR을 활용한 데이터 추출<br>
-      • 크롤링 및 데이터 정제 로직 구현<br>
-      • AI 기반 자소서 생성 고도화
-    </td>
-    <td align="center">
-      • FastAPI API 서버 구축<br>
-      • AI 모델 서빙 자동화<br>
-      • 데이터 파이프라인 구축<br>
-      • Docker 운영 환경
-    </td>
-    <td align="center">
-      • OAuth 2.0 인증 설계<br>
-      • AI 에디터·히스토리 UI<br>
-      • GitHub 연동 시각화<br>
-      • 서비스 가이드 구현
     </td>
   </tr>
 </table>
